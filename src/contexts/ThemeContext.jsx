@@ -9,7 +9,17 @@ export function ThemeProvider({ children }) {
   })
 
   useEffect(() => {
-    document.documentElement.classList.toggle('dark', theme === 'dark')
+    const isDark = theme === 'dark'
+    document.documentElement.classList.toggle('dark', isDark)
+    document.documentElement.style.colorScheme = theme
+    document.body.style.backgroundColor = isDark ? '#020617' : '#f8fafc'
+    document.body.style.color = isDark ? '#ffffff' : '#0f172a'
+
+    const themeColor = document.querySelector('meta[name="theme-color"]')
+    if (themeColor) {
+      themeColor.setAttribute('content', isDark ? '#020617' : '#f8fafc')
+    }
+
     localStorage.setItem('pokemundo-theme', theme)
   }, [theme])
 
