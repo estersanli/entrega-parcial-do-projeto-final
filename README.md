@@ -9,14 +9,19 @@ Aplicação web responsiva desenvolvida com React para explorar Pokémon por mei
 
 ## Capturas de tela
 
-As capturas reais da aplicação ainda precisam ser adicionadas:
+As imagens abaixo mostram a aplicação nos temas claro e escuro, em telas de computador e celular.
 
-- **Desktop:** `<img width="1349" height="596" alt="pokemundo_claro_pc" src="https://github.com/user-attachments/assets/3a4263df-dc20-4b4c-af85-adaa80143f3d" />`
-- **Desktop:** `<img width="1351" height="592" alt="pokemundo_escuro_pc" src="https://github.com/user-attachments/assets/a31526cc-1be8-46e2-9927-93569247685a" />`
-- **Mobile:** `<img width="720" height="1359" alt="pokemundo_claro_celular" src="https://github.com/user-attachments/assets/cf7426cd-7cd6-4ec5-a0ee-00212d32fefe" />`
-- **Mobile:** `<img width="720" height="1358" alt="pokemundo_escuro_celular" src="https://github.com/user-attachments/assets/1e13b921-1f3e-48b9-b5f7-1085fd1bc82a" />`
+### Desktop — tema claro
+<img width="1349" height="596" alt="PokéMundo no desktop — tema claro" src="https://github.com/user-attachments/assets/3a4263df-dc20-4b4c-af85-adaa80143f3d" />
 
-Depois de capturar as telas, salve os arquivos nos caminhos indicados e atualize esta seção para exibi-los.
+### Desktop — tema escuro
+<img width="1351" height="592" alt="PokéMundo no desktop — tema escuro" src="https://github.com/user-attachments/assets/a31526cc-1be8-46e2-9927-93569247685a" />
+
+### Mobile — tema claro
+<img width="720" height="1359" alt="PokéMundo no celular — tema claro" src="https://github.com/user-attachments/assets/cf7426cd-7cd6-4ec5-a0ee-00212d32fefe" />
+
+### Mobile — tema escuro
+<img width="720" height="1358" alt="PokéMundo no celular — tema escuro" src="https://github.com/user-attachments/assets/1e13b921-1f3e-48b9-b5f7-1085fd1bc82a" />
 
 ## Funcionalidades
 
@@ -81,7 +86,7 @@ A aplicação está publicada na **Vercel**: https://entrega-parcial-do-projeto-
 
 O projeto utiliza `npm run build` como comando de build e `dist` como diretório de saída. O arquivo `vercel.json` configura o fallback das rotas da SPA para `index.html`.
 
-Para concluir a validação, teste as rotas diretamente no navegador, a navegação entre páginas, a responsividade em telas menores e o carregamento dos dados da PokéAPI.
+Antes da entrega, confira no navegador a navegação entre Início, Catálogo e Sobre, o acesso direto às rotas, o carregamento dos dados da PokéAPI e a alternância de tema em telas de computador e celular.
 
 ## Parte 4 – Reflexão
 
