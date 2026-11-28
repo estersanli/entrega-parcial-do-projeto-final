@@ -4,17 +4,17 @@ Aplicação web responsiva desenvolvida com React para explorar Pokémon por mei
 
 ## Acesso ao projeto
 
+- **Aplicação publicada:** https://entrega-parcial-do-projeto-final.vercel.app
 - **Repositório:** https://github.com/estersanli/entrega-parcial-do-projeto-final
-- **Deploy:** aguardando publicação na Vercel ou Netlify.
 
 ## Capturas de tela
 
-Adicione nesta seção as capturas reais da aplicação após executar o projeto:
+As capturas reais da aplicação ainda precisam ser adicionadas:
 
 - **Desktop:** `docs/screenshots/desktop.png`
 - **Mobile:** `docs/screenshots/mobile.png`
 
-As imagens devem ser salvas nesses caminhos e incorporadas aqui quando forem capturadas.
+Depois de capturar as telas, salve os arquivos nos caminhos indicados e atualize esta seção para exibi-los.
 
 ## Funcionalidades
 
@@ -75,12 +75,11 @@ As imagens devem ser salvas nesses caminhos e incorporadas aqui quando forem cap
 
 ## Publicação
 
-O projeto está preparado para hospedagem em:
+A aplicação está publicada na **Vercel**: https://entrega-parcial-do-projeto-final.vercel.app
 
-- **Vercel:** importe o repositório e utilize `npm run build` como comando de build e `dist` como diretório de saída. O arquivo `vercel.json` configura o fallback das rotas da SPA.
-- **Netlify:** utilize `npm run build` como comando de build e `dist` como diretório de publicação. O arquivo `public/_redirects` configura o fallback para `index.html`.
+O projeto utiliza `npm run build` como comando de build e `dist` como diretório de saída. O arquivo `vercel.json` configura o fallback das rotas da SPA para `index.html`.
 
-Após publicar, substitua o status acima pelo endereço público do deploy e teste as rotas diretamente no navegador, além da navegação, responsividade e carregamento da API.
+Para concluir a validação, teste as rotas diretamente no navegador, a navegação entre páginas, a responsividade em telas menores e o carregamento dos dados da PokéAPI.
 
 ## Parte 4 – Reflexão
 
