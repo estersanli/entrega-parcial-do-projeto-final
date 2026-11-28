@@ -11,8 +11,10 @@ Aplicação web responsiva desenvolvida com React para explorar Pokémon por mei
 
 As capturas reais da aplicação ainda precisam ser adicionadas:
 
-- **Desktop:** `docs/screenshots/desktop.png`
-- **Mobile:** `docs/screenshots/mobile.png`
+- **Desktop:** `<img width="1349" height="596" alt="pokemundo_claro_pc" src="https://github.com/user-attachments/assets/3a4263df-dc20-4b4c-af85-adaa80143f3d" />`
+- **Desktop:** `<img width="1351" height="592" alt="pokemundo_escuro_pc" src="https://github.com/user-attachments/assets/a31526cc-1be8-46e2-9927-93569247685a" />`
+- **Mobile:** `<img width="720" height="1359" alt="pokemundo_claro_celular" src="https://github.com/user-attachments/assets/cf7426cd-7cd6-4ec5-a0ee-00212d32fefe" />`
+- **Mobile:** `<img width="720" height="1358" alt="pokemundo_escuro_celular" src="https://github.com/user-attachments/assets/1e13b921-1f3e-48b9-b5f7-1085fd1bc82a" />`
 
 Depois de capturar as telas, salve os arquivos nos caminhos indicados e atualize esta seção para exibi-los.
 
