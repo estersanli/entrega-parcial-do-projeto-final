@@ -4,7 +4,7 @@ Aplicação web responsiva desenvolvida com React para explorar Pokémon por mei
 
 ## Acesso ao projeto
 
-- **Aplicação publicada:** https://entrega-parcial-do-projeto-final.vercel.app
+- **Aplicação publicada:** https://pokemundo.vercel.app
 - **Repositório:** https://github.com/estersanli/entrega-parcial-do-projeto-final
 
 ## Capturas de tela
@@ -82,7 +82,7 @@ As imagens abaixo mostram a aplicação nos temas claro e escuro, em telas de co
 
 ## Publicação
 
-A aplicação está publicada na **Vercel**: https://entrega-parcial-do-projeto-final.vercel.app
+A aplicação está publicada na **Vercel**: https://pokemundo.vercel.app
 
 O projeto utiliza `npm run build` como comando de build e `dist` como diretório de saída. O arquivo `vercel.json` configura o fallback das rotas da SPA para `index.html`.
 
