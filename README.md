@@ -1,1 +1,5 @@
-# entrega-parcial-do-projeto-final
+# Parte 4 – Reflexão
+
+Separar as páginas, os componentes reutilizáveis e a lógica de API é importante porque cada parte do projeto passa a ter uma responsabilidade bem definida. A pasta `pages` reúne as telas e organiza o conteúdo de cada rota, enquanto a pasta `components` guarda elementos que podem ser utilizados em diferentes páginas, como botões, cards e cabeçalhos. Isso evita repetição de código e facilita manter uma aparência consistente.
+
+Já a pasta `services` concentra a comunicação com APIs e outras fontes externas. Dessa forma, as páginas não precisam conhecer todos os detalhes das requisições, ficando responsáveis principalmente por apresentar os dados e controlar a interação com o usuário. Essa organização torna o projeto mais fácil de entender, testar, corrigir e ampliar, pois alterações em uma funcionalidade tendem a ficar isoladas na parte correspondente.
